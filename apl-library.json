@@ -1,0 +1,20 @@
+{
+  "name": "sncr",
+  "package": "sncr",
+  "version": "1.0.0",
+  "title": "مكتبة sncr — مكتبة sncr للغة APL للغة APL",
+  "description": "مكتبة sncr للغة APL. كلمات عربية للغة APL تلف حزمة sncr.",
+  "entry": "sncr_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sncr"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sncr"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sncr"
+}
