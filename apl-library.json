@@ -3,7 +3,7 @@
  "package": "sncr",
  "version": "1.0.0",
  "title": "مكتبة sncr للغة APL",
- "description": "مكتبة sncr للغة APL. كلمات عربية للغة APL تلف حزمة sncr.",
+ "description": "التعامل مع وصفات الأدوية المراقبة البرازيلية بأسماء عربية: الأنواع والحدود.",
  "entry": "sncr_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
